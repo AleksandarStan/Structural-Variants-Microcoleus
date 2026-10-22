@@ -17,7 +17,7 @@ In this study we investigate the role of SVs to the adaptation and speciation in
 
 # Data Availability
 
-All the files vcf, alignments --> [link]
+All the vcf files with SV calls and alignment used to infer the species tree can be found at [Figshare](https://doi.org/10.6084/m9.figshare.34745952).
 
 # Citation
 
